@@ -1,0 +1,37 @@
+Yukti AI End-User License Agreement (v1.0)
+Copyright (c) 2026 Manas Chhabra (bytebymanas). All rights reserved.
+
+1. GRANT OF LICENSE
+   Yukti AI binary releases ("Software") published at
+   https://github.com/bytebymanas/yukti.ai are licensed—not sold—for free
+   personal, educational, and non-commercial use on devices you own or control.
+
+2. NO SOURCE CODE LICENSE
+   This repository contains user documentation and compiled release binaries
+   only. No license is granted to source code, reverse-engineer, decompile, or
+   extract proprietary components except where permitted by applicable law.
+
+3. RESTRICTIONS
+   You may not resell, rent, lease, sublicense, repackage, or redistribute the
+   Software for commercial purposes without prior written permission from the
+   copyright holder.
+
+4. THIRD-PARTY SERVICES & LOCAL DATA
+   The Software optionally connects to third-party AI inference providers using
+   credentials you supply (such as Groq, Google Gemini, OpenRouter, or local
+   Ollama). Your use of those services is governed by their respective terms
+   and privacy policies. Your study data remains stored locally on your device.
+
+5. DISCLAIMER OF WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR
+   THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. FEEDBACK & SUPPORT
+   Questions, bug reports, and feature requests may be submitted via:
+   https://github.com/bytebymanas/yukti.ai/issues
