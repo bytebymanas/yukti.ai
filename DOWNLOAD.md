@@ -1,11 +1,11 @@
 # Download & Installation Guide
 
-Use the **instant direct-download links** below (served straight from GitHub Releases):
+Download directly from [**yuktiai.bytebymanas.me**](https://yuktiai.bytebymanas.me) or use the instant GitHub Release links below:
 
 | Platform | Direct Download | Checksum |
 | :--- | :--- | :--- |
-| **macOS (Apple Silicon `arm64`)** | [**Yukti-AI-1.0.0-mac-arm64.dmg ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg) | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
-| **Windows (`x64` Installer)** | [**Yukti-AI-Setup-1.0.0-win64.exe ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-Setup-1.0.0-win64.exe) *(check release notes for availability)* | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
+| **macOS (Apple Silicon `arm64`)** | [**Yukti-AI-1.0.0-mac-arm64.dmg ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg) *(21 MB)* | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
+| **Windows (`x64` Installer)** | *Coming next* (`Yukti-AI-Setup-1.0.0-win64.exe`) | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
 
 Or browse all releases on [**GitHub Releases**](https://github.com/bytebymanas/yukti.ai/releases/latest).
 
@@ -17,8 +17,8 @@ Or browse all releases on [**GitHub Releases**](https://github.com/bytebymanas/y
 
 ### Install steps
 1. Download **`Yukti-AI-1.0.0-mac-arm64.dmg`** from the latest release.
-2. Double-click the `.dmg` to mount it.
-3. Drag **Yukti AI** into the **Applications** folder shortcut.
+2. Double-click the `.dmg` and click **Agree** on the native license dialog.
+3. In the Retina installer window, **drag Yukti AI into Applications**.
 4. Eject the mounted disk image from Finder.
 
 ### First-launch notice ("Apple could not verify Yukti AI")
