@@ -11,15 +11,15 @@
 [![Downloads](https://img.shields.io/github/downloads/bytebymanas/yukti.ai/total?style=for-the-badge&color=1F1E1B&labelColor=181816&logo=github&logoColor=E88B32)](https://github.com/bytebymanas/yukti.ai/releases/latest)
 [![Stars](https://img.shields.io/github/stars/bytebymanas/yukti.ai?style=for-the-badge&color=1F1E1B&labelColor=181816&logo=starship&logoColor=F0A34A)](https://github.com/bytebymanas/yukti.ai/stargazers)
 
-[![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20(Live)-181816?style=flat-square&logo=apple&logoColor=F1EEE8)](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg)
-[![Windows](https://img.shields.io/badge/Windows-x64%20(Coming%20Next)-181816?style=flat-square&logo=windows&logoColor=A6A095)](DOWNLOAD.md#windows-64-bit--windows-10--11)
+[![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20(21%20MB)-181816?style=flat-square&logo=apple&logoColor=F1EEE8)](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg)
+[![Windows](https://img.shields.io/badge/Windows-64--bit%20(21%20MB)-181816?style=flat-square&logo=windows&logoColor=E88B32)](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-Setup-1.0.0-win64.exe)
 [![Cost](https://img.shields.io/badge/Cost-%E2%82%B90%20Forever-181816?style=flat-square)](SETUP.md)
 [![Last Updated](https://img.shields.io/github/last-commit/bytebymanas/yukti.ai?style=flat-square&color=E88B32&labelColor=181816&label=updated)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/License-Free%20End--User-181816?style=flat-square)](LICENSE)
 
 <br />
 
-[**⬇ Download macOS (.dmg · 21 MB)**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg) &nbsp;·&nbsp; [**⚡ 3-Engine Setup**](SETUP.md) &nbsp;·&nbsp; [**📖 Install Guide**](DOWNLOAD.md) &nbsp;·&nbsp; [**🔒 Privacy**](PRIVACY.md) &nbsp;·&nbsp; [**📝 Changelog**](CHANGELOG.md)
+<a href="https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg"><img src="https://img.shields.io/badge/Download_for_macOS-21_MB-E88B32?style=for-the-badge&logo=apple&logoColor=16130F" alt="Download for macOS" /></a>&nbsp;&nbsp;<a href="https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-Setup-1.0.0-win64.exe"><img src="https://img.shields.io/badge/Download_for_Windows-21_MB-E88B32?style=for-the-badge&logo=windows&logoColor=16130F" alt="Download for Windows" /></a>&nbsp;&nbsp;<a href="SETUP.md"><img src="https://img.shields.io/badge/3--Engine_Setup-Guide-1F1E1B?style=for-the-badge" alt="3-Engine Setup Guide" /></a>&nbsp;&nbsp;<a href="DOWNLOAD.md"><img src="https://img.shields.io/badge/Install_Help-Docs-1F1E1B?style=for-the-badge" alt="Install Help" /></a>&nbsp;&nbsp;<a href="PRIVACY.md"><img src="https://img.shields.io/badge/Privacy-Local--First-1F1E1B?style=for-the-badge" alt="Privacy" /></a>
 
 <br />
 
@@ -124,9 +124,9 @@ Strictly on your own computer (<code>~/Library/Application Support/Yukti AI/</co
 </details>
 
 <details>
-<summary><b>When is the Windows installer coming?</b></summary>
+<summary><b>Is the Windows installer available now?</b></summary>
 <br />
-The Windows <code>x64</code> Inno Setup installer (with native license wizard and Start Menu/Desktop shortcuts) is being packaged next and will land right beside the macOS <code>.dmg</code> in <a href="https://github.com/bytebymanas/yukti.ai/releases/latest">Releases</a>.
+Yes! Both <code>Yukti-AI-1.0.0-mac-arm64.dmg</code> (21 MB) and <code>Yukti-AI-Setup-1.0.0-win64.exe</code> (21 MB, native license wizard + Start Menu/Desktop shortcuts) are live side-by-side in <a href="https://github.com/bytebymanas/yukti.ai/releases/latest">Releases</a>.
 </details>
 
 ---

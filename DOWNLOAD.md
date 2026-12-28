@@ -5,7 +5,7 @@ Download directly from [**yuktiai.bytebymanas.me**](https://yuktiai.bytebymanas.
 | Platform | Direct Download | Checksum |
 | :--- | :--- | :--- |
 | **macOS (Apple Silicon `arm64`)** | [**Yukti-AI-1.0.0-mac-arm64.dmg ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg) *(21 MB)* | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
-| **Windows (`x64` Installer)** | *Coming next* (`Yukti-AI-Setup-1.0.0-win64.exe`) | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
+| **Windows (`x64` Installer)** | [**Yukti-AI-Setup-1.0.0-win64.exe ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-Setup-1.0.0-win64.exe) *(21 MB)* | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
 
 Or browse all releases on [**GitHub Releases**](https://github.com/bytebymanas/yukti.ai/releases/latest).
 
@@ -50,11 +50,9 @@ Compare the output against `SHA256SUMS.txt` on the release page.
 
 **Requirements:** Windows 10 (1903+) or Windows 11 (`x64`) · Microsoft Edge WebView2 Runtime (pre-installed on Windows 11 and updated Windows 10).
 
-> **v1.0.0 Availability Note:** If the Windows installer (`Yukti-AI-Setup-1.0.0-win64.exe`) is not yet attached to `v1.0.0`, check the latest release notes — Windows binaries are compiled separately on Windows x64 and uploaded when ready.
-
 ### Install steps
-1. Download **`Yukti-AI-Setup-1.0.0-win64.exe`** (or the portable `.zip`) from the latest release.
-2. Double-click the installer (or extract the `.zip` and run `Yukti AI.exe`).
+1. Download **`Yukti-AI-Setup-1.0.0-win64.exe`** from the latest release.
+2. Double-click the installer, accept the **Free Edition License Agreement**, and follow the wizard.
 
 ### First-launch notice ("Windows protected your PC")
 Because this free release isn't signed with a paid EV code-signing certificate, Windows Defender SmartScreen displays a blue warning on first launch:
