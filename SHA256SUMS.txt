@@ -1,1 +1,1 @@
-d24cbd8c94ab1f59a44f2cacdcea0a9b0e48520b3bd756e623ca7ee610268404  Yukti-AI-1.0.0-mac-arm64.dmg
+be0e8027e231f3499340490fe4c37cf67481bb9168e3cee81f617f491f7cc4a8  Yukti-AI-1.0.0-mac-arm64.dmg
