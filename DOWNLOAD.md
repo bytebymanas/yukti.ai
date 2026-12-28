@@ -1,8 +1,13 @@
 # Download & Installation Guide
 
-Get the latest installers from [**GitHub Releases**](https://github.com/bytebymanas/yukti.ai/releases/latest).
+Use the **instant direct-download links** below (served straight from GitHub Releases):
 
-Verify downloads anytime against `SHA256SUMS.txt` attached to each release.
+| Platform | Direct Download | Checksum |
+| :--- | :--- | :--- |
+| **macOS (Apple Silicon `arm64`)** | [**Yukti-AI-1.0.0-mac-arm64.dmg ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg) | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
+| **Windows (`x64` Installer)** | [**Yukti-AI-Setup-1.0.0-win64.exe ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-Setup-1.0.0-win64.exe) *(check release notes for availability)* | [`SHA256SUMS.txt`](https://github.com/bytebymanas/yukti.ai/releases/latest/download/SHA256SUMS.txt) |
+
+Or browse all releases on [**GitHub Releases**](https://github.com/bytebymanas/yukti.ai/releases/latest).
 
 ---
 

@@ -8,11 +8,11 @@
 
 Think clearly. Solve deliberately. Build habits that actually stick.
 
-[![Latest Release](https://img.shields.io/github/v/release/bytebymanas/yukti.ai?style=flat-square&color=E2933A&label=release)](https://github.com/bytebymanas/yukti.ai/releases/latest)
+[![Latest Release](https://img.shields.io/github/v/release/bytebymanas/yukti.ai?style=flat-square&color=E88B32&label=release)](https://github.com/bytebymanas/yukti.ai/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-macOS%20(arm64)%20%7C%20Windows%20(x64)-181816?style=flat-square)](DOWNLOAD.md)
 [![License](https://img.shields.io/badge/license-End--User%20License-181816?style=flat-square)](LICENSE)
 
-[**Download Latest Release →**](https://github.com/bytebymanas/yukti.ai/releases/latest) &nbsp;·&nbsp; [**Install Guide**](DOWNLOAD.md) &nbsp;·&nbsp; [**Free AI Setup**](SETUP.md) &nbsp;·&nbsp; [**Privacy**](PRIVACY.md)
+[**Download macOS (.dmg) ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-1.0.0-mac-arm64.dmg) &nbsp;·&nbsp; [**Download Windows (.exe) ↓**](https://github.com/bytebymanas/yukti.ai/releases/latest/download/Yukti-AI-Setup-1.0.0-win64.exe) &nbsp;·&nbsp; [**Install Guide**](DOWNLOAD.md) &nbsp;·&nbsp; [**Free AI Setup**](SETUP.md) &nbsp;·&nbsp; [**Privacy**](PRIVACY.md)
 
 </div>
 
